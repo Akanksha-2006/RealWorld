@@ -1,42 +1,64 @@
-![RealWorld Example Applications](assets/media/realworld-dual-mode.png)
+🌍 RealWorld – Medium.com Clone (My Implementation)
 
-<p align="center" style="margin-top: 30px;"><img src="assets/media/stacks_hr.gif"></p>
+<p align="center" style="margin-top: 30px;"> <img src="assets/media/stacks_hr.gif"> </p>
 
-### See how [_the exact same_ Medium.com clone](https://demo.realworld.show) is built using different [frontends](https://codebase.show/projects/realworld?category=frontend) and [backends](https://codebase.show/projects/realworld?category=backend)
+📌 About This Project
+This is my implementation of the RealWorld Medium.com Clone, built following the official RealWorld API specification.
 
-You can combine any frontend with any backend, because **they all adhere to the same API spec**
+The purpose of this project is to understand how real-world applications are structured — not just small “todo app” demos, but production-like applications with authentication, CRUD operations, routing, and scalable architecture.
 
-While most "todo" demos provide an excellent cursory glance at a framework's capabilities, they typically don't convey the knowledge & perspective required to actually build _real_ applications with it.
+Unlike basic demos, RealWorld demonstrates how full-stack applications work with modular frontend and backend systems.
 
-**RealWorld** solves this by allowing you to choose any frontend (React, Angular, & more) and any backend (Node, Django, & more).
+🚀 Key Concept
+The most powerful idea behind RealWorld:
+✅ The same application can run with different frontends and backends
+✅ All stacks follow a shared API specification
+✅ Any frontend can connect with any backend
 
-_Read the [full blog post announcing RealWorld on Medium.](https://medium.com/@ericsimons/introducing-realworld-6016654d36b5)_
+This ensures clean architecture, scalability, and modular development.
 
-Join us on [GitHub Discussions!](https://github.com/realworld-apps/realworld/discussions) 🎉
+🛠 Tech Stack (My Implementation)
+Frontend: (Add your framework here – React / Angular / etc.)
+Backend: (Add if applicable)
+API: RealWorld Standard API Spec
+Styling: Shared RealWorld CSS Theme
+Authentication: JWT-based Auth
+CRUD: Articles, Comments, Profiles, Favorites
 
-# Implementations
+💡 Features Implemented
+User authentication (Login / Register)
+Create, edit, delete articles
+Comment system
+Follow / Unfollow users
+Favorite / Unfavorite articles
+Global & personalized feed
+Profile pages
 
-Over 100 implementations have been created using various languages, libraries, and frameworks.
+📚 Why I Built This
+As a developer, I wanted to:
+Understand real-world application structure
+Practice scalable folder architecture
+Work with API integration
+Improve authentication flow understanding
+Learn modular frontend-backend separation
 
-Explore them on [**CodebaseShow**](https://codebase.show/projects/realworld).
+This project helped me move beyond small demo apps and think like a production-level developer.
 
-# Create a new implementation
+🔗 API & Resources
+Hosted Public API: https://api.realworld.show
+Demo Application: https://demo.realworld.show
+Official Documentation: https://docs.realworld.show
+Codebase Reference: https://codebase.show/projects/realworld
 
-[**Create a new implementation >>>**](https://docs.realworld.show/implementation-creation/introduction)
+🎯 What I Learned
+API-first development
+Component reusability
+State management patterns
+Clean architecture principles
+Real-world authentication flow
+Scalable project structuring
 
-Or you can [view upcoming implementations (WIPs)](https://github.com/realworld-apps/realworld/discussions/categories/wip-implementations).
+👩‍💻 Author
 
-# Learn more
-
-- [Documentation introduction](https://docs.realworld.show/introduction/)
-- Every tutorial is built against the same [API spec](specs/api/) to ensure modularity of every frontend & backend
-- A shared [CSS theme](assets/theme/styles.css) is provided to build frontend implementations with identical UI/UX
-- A shared [E2E test suite](specs/e2e/) is available to validate frontend implementations
-- There is a hosted version of the backend API available for public usage at [api.realworld.show](https://api.realworld.show) (with strong account isolation), no API keys are required
-- There is an angular frontend plugged to this backend available at [demo.realworld.show](https://demo.realworld.show)
-- Interested in creating a new RealWorld stack? View our [starter guide & spec](https://docs.realworld.show/implementation-creation/introduction)
-
-# Active Maintainers
-
-- **[c4ffein](https://github.com/c4ffein) - Maintainer** - currently maintains the [demo website](https://demo.realworld.show)
-- **[Manuel Vila](https://github.com/mvila) - Maintainer** - creator of the [Layr framework](https://layrjs.com) and the [CodebaseShow website](https://codebase.show/)
+Akanksha Gupta
+Full Stack Developer | B.Tech IT Student
